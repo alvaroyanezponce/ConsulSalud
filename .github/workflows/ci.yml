@@ -1,0 +1,29 @@
+name: ConsulSalud CI
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Mostrar archivos
+        run: ls -la
+
+      - name: Verificar HTML
+        run: test -f index.html
+
+      - name: Verificar CSS
+        run: test -f style.css
+
+      - name: Verificar JavaScript
+        run: test -f app.js
+
+      - name: Pipeline completado
+        run: echo "ConsulSalud validado correctamente"
