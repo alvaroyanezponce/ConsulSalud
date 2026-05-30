@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConsulSalud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🏥 ConsulSalud</h1>
+        <p>Sistema de Gestión de Citas Médicas</p>
+    </header>
+
+    <main>
+
+        <section class="formulario">
+            <h2>Registrar Cita</h2>
+
+            <input type="text" id="paciente" placeholder="Nombre del paciente">
+
+            <select id="especialidad">
+                <option value="">Seleccione especialidad</option>
+                <option>Medicina General</option>
+                <option>Pediatría</option>
+                <option>Cardiología</option>
+                <option>Dermatología</option>
+            </select>
+
+            <input type="date" id="fecha">
+
+            <button onclick="agregarCita()">
+                Registrar Cita
+            </button>
+        </section>
+
+        <section class="lista">
+            <h2>Citas Programadas</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Paciente</th>
+                        <th>Especialidad</th>
+                        <th>Fecha</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaCitas">
+
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
